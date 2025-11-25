@@ -1,0 +1,7 @@
+{
+  "name": "prettyhire",
+  "description": "An Angular-based job search platform, allowing users to search for hourly and local jobs. It features a reactive search, job saving functionality, and a responsive, modern UI built with Tailwind CSS.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
